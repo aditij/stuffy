@@ -1,0 +1,8 @@
+{
+  "name": "ToyPal Live",
+  "description": "Bring your favorite stuffed animals to life with AI! Take a photo of your toy and start a real-time conversation with it using the Gemini Multimodal Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
